@@ -1,0 +1,9 @@
+/jars/
+/out/
+/logs/
+logs
+out
+.idea
+*.iml
+AutoToolClient.iml
+*.MF
