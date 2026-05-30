@@ -1,8 +1,14 @@
 package fuguriprivatecoding.autotoolrecode.module.impl.visual;
 
+import fuguriprivatecoding.autotoolrecode.event.Event;
 import fuguriprivatecoding.autotoolrecode.module.Category;
 import fuguriprivatecoding.autotoolrecode.module.Module;
 import fuguriprivatecoding.autotoolrecode.module.ModuleInfo;
 
-@ModuleInfo(name = "Hand", category = Category.VISUAL)
-public class Hand extends Module {}
+@ModuleInfo(name = "Hand", category = Category.VISUAL, description = "Скрывает руку из первого лица.")
+public class Hand extends Module {
+    public static boolean enabled;
+    @Override public void onEnable()  { enabled = true; }
+    @Override public void onDisable() { enabled = false; }
+    @Override public void onEvent(Event event) {}
+}

@@ -14,4 +14,16 @@ public interface MinecraftAccessor {
 
     @Accessor("timer")
     Timer getTimer();
+
+    @Accessor("rightClickDelay")
+    int getRightClickDelay();
+
+    @Accessor("rightClickDelay")
+    void setRightClickDelay(int delay);
+
+    @Accessor("missTime")
+    int getMissTime();
+
+    @Accessor("missTime")
+    void setMissTime(int v);
 }
