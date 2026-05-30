@@ -22,6 +22,7 @@ public class MixinIngameHud {
         event.setScaledWidth(w);
         event.setScaledHeight(h);
         event.setPartialTicks(partialTick);
+        event.setPoseStack(poseStack);
         event.call();
     }
 }

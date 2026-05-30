@@ -54,11 +54,4 @@ public class MixinLocalPlayer {
         event.call();
         if (event.isCanceled()) ci.cancel();
     }
-
-    @Inject(at = @At("HEAD"), method = "jumpFromGround")
-    private void onJump(CallbackInfo ci) {
-        LocalPlayer player = (LocalPlayer)(Object)this;
-        JumpEvent event = new JumpEvent(player.getYRot());
-        event.call();
-    }
 }

@@ -14,6 +14,7 @@ public class MixinGameRenderer {
     private void onRenderLevel(float partialTick, long finishNanoTime,
                                com.mojang.blaze3d.vertex.PoseStack poseStack, CallbackInfo ci) {
         Render3DEvent.INST.setPartialTicks(partialTick);
+        Render3DEvent.INST.setPoseStack(poseStack);
         Render3DEvent.INST.call();
     }
 }

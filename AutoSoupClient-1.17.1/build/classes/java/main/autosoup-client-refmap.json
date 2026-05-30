@@ -1,6 +1,7 @@
 {
   "mappings": {
     "fuguriprivatecoding/autotoolrecode/mixin/MixinClientPacketListener": {
+      "handleContainerContent": "Lnet/minecraft/class_634;handleContainerContent(Lnet/minecraft/class_2649;)V",
       "handleSetEntityMotion": "Lnet/minecraft/class_634;handleSetEntityMotion(Lnet/minecraft/class_2743;)V"
     },
     "fuguriprivatecoding/autotoolrecode/mixin/MixinConnection": {
@@ -16,6 +17,7 @@
       "render": "Lnet/minecraft/class_329;method_1753(Lnet/minecraft/class_4587;F)V"
     },
     "fuguriprivatecoding/autotoolrecode/mixin/MixinLivingEntity": {
+      "jumpFromGround": "Lnet/minecraft/class_1309;method_6043()V",
       "knockback": "Lnet/minecraft/class_1309;method_6005(DDD)V"
     },
     "fuguriprivatecoding/autotoolrecode/mixin/MixinLocalPlayer": {
@@ -27,12 +29,16 @@
       "tick": "Lnet/minecraft/class_310;method_1574()V"
     },
     "fuguriprivatecoding/autotoolrecode/mixin/MixinTimer": {
-      "net.minecraft.client.Minecraft": "net/minecraft/class_310"
+      "msPerTick": "field_1968:F"
+    },
+    "fuguriprivatecoding/autotoolrecode/mixin/accessor/MinecraftAccessor": {
+      "timer": "field_1728:Lnet/minecraft/class_317;"
     }
   },
   "data": {
     "named:intermediary": {
       "fuguriprivatecoding/autotoolrecode/mixin/MixinClientPacketListener": {
+        "handleContainerContent": "Lnet/minecraft/class_634;handleContainerContent(Lnet/minecraft/class_2649;)V",
         "handleSetEntityMotion": "Lnet/minecraft/class_634;handleSetEntityMotion(Lnet/minecraft/class_2743;)V"
       },
       "fuguriprivatecoding/autotoolrecode/mixin/MixinConnection": {
@@ -48,6 +54,7 @@
         "render": "Lnet/minecraft/class_329;method_1753(Lnet/minecraft/class_4587;F)V"
       },
       "fuguriprivatecoding/autotoolrecode/mixin/MixinLivingEntity": {
+        "jumpFromGround": "Lnet/minecraft/class_1309;method_6043()V",
         "knockback": "Lnet/minecraft/class_1309;method_6005(DDD)V"
       },
       "fuguriprivatecoding/autotoolrecode/mixin/MixinLocalPlayer": {
@@ -59,7 +66,10 @@
         "tick": "Lnet/minecraft/class_310;method_1574()V"
       },
       "fuguriprivatecoding/autotoolrecode/mixin/MixinTimer": {
-        "net.minecraft.client.Minecraft": "net/minecraft/class_310"
+        "msPerTick": "field_1968:F"
+      },
+      "fuguriprivatecoding/autotoolrecode/mixin/accessor/MinecraftAccessor": {
+        "timer": "field_1728:Lnet/minecraft/class_317;"
       }
     }
   }

@@ -12,7 +12,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(ClientPacketListener.class)
 public class MixinClientPacketListener {
 
-    @Inject(method = "handleContainerSetContent",
+    @Inject(method = "handleContainerContent",
             at = @At("HEAD"))
     private void onHandleContainer(net.minecraft.network.protocol.game.ClientboundContainerSetContentPacket pkt, CallbackInfo ci) {
         PacketEvent event = new PacketEvent(pkt, PacketDirection.RECEIVE);

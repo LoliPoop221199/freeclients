@@ -1,16 +1,22 @@
 package fuguriprivatecoding.autotoolrecode.mixin;
 
-import fuguriprivatecoding.autotoolrecode.mixin.accessor.TimerAccessor;
+import net.minecraft.client.Timer;
+import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Mutable;
+import org.spongepowered.asm.mixin.gen.Accessor;
 
 /**
- * Timer mixin — placeholder.
- * net.minecraft.util.Timer is not directly accessible in Fabric 1.17.1
- * without an access widener. Timer speed is stored in TimerAccessor.timerSpeed
- * and can be applied via custom logic if needed.
+ * Accessor mixin for {@link net.minecraft.client.Timer}.
+ * Exposes {@code msPerTick} so it can be modified at runtime (Timer module).
  */
-@Mixin(targets = "net.minecraft.client.Minecraft")
-public class MixinTimer {
-    // Timer modification requires access widener for private Timer field.
-    // Implement via AccessWidener: accessible field net.minecraft.client.Minecraft timer
+@Mixin(Timer.class)
+public interface MixinTimer {
+
+    @Mutable
+    @Accessor("msPerTick")
+    void setMsPerTick(float msPerTick);
+
+    @Accessor("msPerTick")
+    float getMsPerTick();
 }

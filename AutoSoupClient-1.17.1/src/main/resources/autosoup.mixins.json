@@ -3,19 +3,7 @@
   "minVersion": "0.8",
   "package": "fuguriprivatecoding.autotoolrecode.mixin",
   "compatibilityLevel": "JAVA_16",
-  "mixins": [
-    "MixinMinecraft",
-    "MixinLocalPlayer",
-    "MixinClientPacketListener",
-    "MixinConnection",
-    "MixinGameRenderer",
-    "MixinIngameHud",
-    "MixinEntityRenderer",
-    "MixinAbstractClientPlayer",
-    "MixinLivingEntity",
-    "MixinPlayerMoveControl",
-    "MixinTimer"
-  ],
+  "mixins": [],
   "client": [
     "MixinMinecraft",
     "MixinLocalPlayer",
@@ -27,7 +15,8 @@
     "MixinAbstractClientPlayer",
     "MixinLivingEntity",
     "MixinPlayerMoveControl",
-    "MixinTimer"
+    "MixinTimer",
+    "accessor.MinecraftAccessor"
   ],
   "injectors": {
     "defaultRequire": 1
