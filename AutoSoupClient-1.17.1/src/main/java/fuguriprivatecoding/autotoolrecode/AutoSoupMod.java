@@ -1,15 +1,12 @@
 package fuguriprivatecoding.autotoolrecode;
 
 import fuguriprivatecoding.autotoolrecode.bind.KeyBinds;
-import fuguriprivatecoding.autotoolrecode.command.Commands;
-import fuguriprivatecoding.autotoolrecode.event.events.world.ChatMessageEvent;
 import fuguriprivatecoding.autotoolrecode.gui.clickgui.ClickScreen;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
+import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
-import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
-import net.minecraft.client.Minecraft;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
@@ -20,10 +17,19 @@ public class AutoSoupMod implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
-        LOGGER.info("AutoSoup Client 1.17.1 загружается...");
+        LOGGER.info("[AutoSoupClient] Регистрация событий...");
 
+        // Инициализация после старта клиента
+        ClientLifecycleEvents.CLIENT_STARTED.register(mc -> {
+            Client.init();
+            LOGGER.info("[AutoSoupClient] Клиент инициализирован!");
+        });
+
+        // Тик
         ClientTickEvents.END_CLIENT_TICK.register(mc -> {
-            // Open ClickGUI
+            if (mc.player == null) return;
+
+            // Открыть ClickGUI по RShift
             if (KeyBinds.OPEN_GUI_KEY.consumeClick()) {
                 if (mc.screen == null) {
                     mc.setScreen(new ClickScreen());
@@ -32,5 +38,8 @@ public class AutoSoupMod implements ClientModInitializer {
                 }
             }
         });
+
+        // Закрытие
+        ClientLifecycleEvents.CLIENT_STOPPING.register(mc -> Client.onClose());
     }
 }

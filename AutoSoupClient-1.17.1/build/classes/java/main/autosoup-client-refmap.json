@@ -24,9 +24,6 @@
       "tick": "Lnet/minecraft/class_746;tick()V"
     },
     "fuguriprivatecoding/autotoolrecode/mixin/MixinMinecraft": {
-      "<init>": "Lnet/minecraft/class_310;<init>(Lnet/minecraft/class_542;)V",
-      "handleKeybinds": "Lnet/minecraft/class_310;method_1508()V",
-      "stop": "Lnet/minecraft/class_310;method_1592()V",
       "tick": "Lnet/minecraft/class_310;method_1574()V"
     },
     "fuguriprivatecoding/autotoolrecode/mixin/MixinTimer": {
@@ -59,9 +56,6 @@
         "tick": "Lnet/minecraft/class_746;tick()V"
       },
       "fuguriprivatecoding/autotoolrecode/mixin/MixinMinecraft": {
-        "<init>": "Lnet/minecraft/class_310;<init>(Lnet/minecraft/class_542;)V",
-        "handleKeybinds": "Lnet/minecraft/class_310;method_1508()V",
-        "stop": "Lnet/minecraft/class_310;method_1592()V",
         "tick": "Lnet/minecraft/class_310;method_1574()V"
       },
       "fuguriprivatecoding/autotoolrecode/mixin/MixinTimer": {

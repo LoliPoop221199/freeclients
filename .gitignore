@@ -6,3 +6,10 @@ crash-reports/
 logs/
 out/
 AutoTool/djlCache/
+.env
+.env.*
+*.env
+credentials.json
+*.pem
+*.key
+.credentials
