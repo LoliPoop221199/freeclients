@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "autosoup-client",
+  "version": "${version}",
+  "name": "AutoSoup Client",
+  "description": "AutoTool Recode — чит клиент для Minecraft 1.17.1",
+  "authors": ["AutoTool Team"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "fuguriprivatecoding.autotoolrecode.AutoSoupMod"
+    ]
+  },
+  "mixins": [
+    "autosoup.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric": "*",
+    "minecraft": "1.17.x",
+    "java": ">=16"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "mappings": {
+    "fuguriprivatecoding/autotoolrecode/mixin/MixinClientPacketListener": {
+      "handleSetEntityMotion": "Lnet/minecraft/class_634;handleSetEntityMotion(Lnet/minecraft/class_2743;)V"
+    },
+    "fuguriprivatecoding/autotoolrecode/mixin/MixinConnection": {
+      "send(Lnet/minecraft/network/protocol/Packet;)V": "Lnet/minecraft/class_2535;method_10743(Lnet/minecraft/class_2596;)V"
+    },
+    "fuguriprivatecoding/autotoolrecode/mixin/MixinEntityRenderer": {
+      "causeFallDamage": "Lnet/minecraft/class_1297;method_5747(FFLnet/minecraft/class_1282;)Z"
+    },
+    "fuguriprivatecoding/autotoolrecode/mixin/MixinGameRenderer": {
+      "renderLevel": "Lnet/minecraft/class_757;method_3188(FJLnet/minecraft/class_4587;)V"
+    },
+    "fuguriprivatecoding/autotoolrecode/mixin/MixinIngameHud": {
+      "render": "Lnet/minecraft/class_329;method_1753(Lnet/minecraft/class_4587;F)V"
+    },
+    "fuguriprivatecoding/autotoolrecode/mixin/MixinLivingEntity": {
+      "knockback": "Lnet/minecraft/class_1309;method_6005(DDD)V"
+    },
+    "fuguriprivatecoding/autotoolrecode/mixin/MixinLocalPlayer": {
+      "aiStep": "Lnet/minecraft/class_746;aiStep()V",
+      "setSprinting": "Lnet/minecraft/class_746;setSprinting(Z)V",
+      "tick": "Lnet/minecraft/class_746;tick()V"
+    },
+    "fuguriprivatecoding/autotoolrecode/mixin/MixinMinecraft": {
+      "<init>": "Lnet/minecraft/class_310;<init>(Lnet/minecraft/class_542;)V",
+      "handleKeybinds": "Lnet/minecraft/class_310;method_1508()V",
+      "stop": "Lnet/minecraft/class_310;method_1592()V",
+      "tick": "Lnet/minecraft/class_310;method_1574()V"
+    },
+    "fuguriprivatecoding/autotoolrecode/mixin/MixinTimer": {
+      "net.minecraft.client.Minecraft": "net/minecraft/class_310"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "fuguriprivatecoding/autotoolrecode/mixin/MixinClientPacketListener": {
+        "handleSetEntityMotion": "Lnet/minecraft/class_634;handleSetEntityMotion(Lnet/minecraft/class_2743;)V"
+      },
+      "fuguriprivatecoding/autotoolrecode/mixin/MixinConnection": {
+        "send(Lnet/minecraft/network/protocol/Packet;)V": "Lnet/minecraft/class_2535;method_10743(Lnet/minecraft/class_2596;)V"
+      },
+      "fuguriprivatecoding/autotoolrecode/mixin/MixinEntityRenderer": {
+        "causeFallDamage": "Lnet/minecraft/class_1297;method_5747(FFLnet/minecraft/class_1282;)Z"
+      },
+      "fuguriprivatecoding/autotoolrecode/mixin/MixinGameRenderer": {
+        "renderLevel": "Lnet/minecraft/class_757;method_3188(FJLnet/minecraft/class_4587;)V"
+      },
+      "fuguriprivatecoding/autotoolrecode/mixin/MixinIngameHud": {
+        "render": "Lnet/minecraft/class_329;method_1753(Lnet/minecraft/class_4587;F)V"
+      },
+      "fuguriprivatecoding/autotoolrecode/mixin/MixinLivingEntity": {
+        "knockback": "Lnet/minecraft/class_1309;method_6005(DDD)V"
+      },
+      "fuguriprivatecoding/autotoolrecode/mixin/MixinLocalPlayer": {
+        "aiStep": "Lnet/minecraft/class_746;aiStep()V",
+        "setSprinting": "Lnet/minecraft/class_746;setSprinting(Z)V",
+        "tick": "Lnet/minecraft/class_746;tick()V"
+      },
+      "fuguriprivatecoding/autotoolrecode/mixin/MixinMinecraft": {
+        "<init>": "Lnet/minecraft/class_310;<init>(Lnet/minecraft/class_542;)V",
+        "handleKeybinds": "Lnet/minecraft/class_310;method_1508()V",
+        "stop": "Lnet/minecraft/class_310;method_1592()V",
+        "tick": "Lnet/minecraft/class_310;method_1574()V"
+      },
+      "fuguriprivatecoding/autotoolrecode/mixin/MixinTimer": {
+        "net.minecraft.client.Minecraft": "net/minecraft/class_310"
+      }
+    }
+  }
+}

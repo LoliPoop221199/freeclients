@@ -13,7 +13,7 @@ import java.util.concurrent.CompletableFuture;
 import java.util.function.BiConsumer;
 
 public class MicrosoftAuthCallback implements Closeable {
-    public static final String url = "https://login.live.com/oauth20_authorize.srf?client_id=54fd49e4-2103-4044-9603-2b028c814ec3&response_type=code&scope=XboxLive.signin%20XboxLive.offline_access&redirect_uri=http://localhost:59125&prompt=select_account";
+    public static final String url = "https://login.live.com/oauth20_authorize.srf?client_id=mc-legacy-rebuild&response_type=code&scope=XboxLive.signin%20XboxLive.offline_access&redirect_uri=http://localhost:59125&prompt=select_account";
     private static HttpServer server;
 
     public CompletableFuture<Account> start(BiConsumer<String, Object[]> progressHandler) {
